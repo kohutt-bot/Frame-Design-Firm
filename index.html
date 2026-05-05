@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frame.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-loader" aria-hidden="true">
+      <div class="loader-media">
+        <figure class="loader-slide is-active">
+          <img src="assets/photo-bridge.jpg" alt="" />
+        </figure>
+        <figure class="loader-slide">
+          <img src="assets/photo-skyline.jpg" alt="" />
+        </figure>
+        <figure class="loader-slide">
+          <img src="assets/photo-oculus.jpg" alt="" />
+        </figure>
+        <figure class="loader-slide">
+          <img src="assets/photo-building.jpg" alt="" />
+        </figure>
+        <figure class="loader-slide">
+          <img src="assets/IMG_6193.jpg" alt="" />
+        </figure>
+      </div>
+      <div class="loader-scrim"></div>
+      <div class="loader-center">
+        <div class="loader-center-inner">
+          <p class="loader-kicker">New York visual practice</p>
+          <img class="loader-logo" src="assets/frame_white.png" alt="frame logo" />
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <a class="wordmark" href="index.html" aria-label="frame home">frame.</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <div class="site-nav-panel">
+          <div class="site-nav-header">
+            <button class="site-nav-close" type="button" aria-label="Close menu">
+              <span aria-hidden="true"></span>
+              <span class="site-nav-close-label">Menu</span>
+            </button>
+          </div>
+          <a class="site-nav-brand" href="index.html">frame.</a>
+          <div class="site-nav-links">
+            <a href="work.html">Work</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-image-wrap">
+          <video
+            class="hero-image hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="assets/IMG_6193.jpg"
+            aria-label="Showreel video"
+          >
+            <source src="assets/hero-video.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="thumb-strip" aria-label="Selected frames">
+          <img src="assets/photo-bridge.jpg" alt="Manhattan Bridge between buildings" />
+          <img src="assets/photo-building.jpg" alt="Ornate stone building facade" />
+          <img src="assets/photo-skyline.jpg" alt="Waterfront skyline view" />
+          <img src="assets/photo-oculus.jpg" alt="Architectural interior lines" />
+          <img src="assets/photo-building.jpg" alt="Detailed building corner against sky" />
+        </div>
+      </section>
+
+      <section class="editorial reveal" id="about">
+        <div class="editorial-heading">
+          <h1>Design that<br />Moves</h1>
+          <a class="pill-link" href="work.html">Our work</a>
+        </div>
+        <p class="editorial-copy">
+          A New York-based design practice shaping identities, publications, and digital
+          experiences through structure, rhythm, and atmosphere.
+        </p>
+      </section>
+
+      <section class="image-band image-band-cinematic reveal">
+        <div class="image-band-frame">
+          <img src="assets/IMG_1905.jpg" alt="City scene photograph" />
+        </div>
+      </section>
+
+      <section class="image-band image-band-tall image-band-cinematic reveal">
+        <div class="image-band-frame">
+          <img src="assets/IMG_0795.jpg" alt="Architectural photograph" />
+        </div>
+      </section>
+
+      <section class="editorial reveal" id="work">
+        <div class="editorial-heading">
+          <h2>Featured<br />Projects</h2>
+          <a class="pill-link" href="#contact">Contact</a>
+        </div>
+        <p class="editorial-copy">
+          Visual identities, editorial systems, campaigns, and digital experiences created with a
+          focus on clarity, tension, and form.
+        </p>
+      </section>
+
+      <section class="project-list reveal">
+        <article class="project-item">
+          <p class="project-kicker">01 Editorial Design</p>
+          <img src="assets/project-brooklyn.jpg" alt="Brooklyn Rules editorial cover mockup" />
+        </article>
+
+        <article class="project-item">
+          <p class="project-kicker">02 Digital Experiences</p>
+          <img src="assets/Web_In.jpg" alt="Three Birds Coffee House website mockup" />
+        </article>
+      </section>
+
+      <section class="editorial editorial-bottom reveal">
+        <div class="editorial-heading">
+          <h2>We design<br />with restraint</h2>
+          <a class="pill-link" href="#contact">Start</a>
+        </div>
+        <p class="editorial-copy">
+          Not less for the sake of less, but less with purpose. Space becomes structure. Type
+          becomes image. Movement becomes identity.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal" id="contact">
+      <p class="footer-line">not a design firm.</p>
+      <div class="footer-grid">
+        <a class="footer-brand" href="index.html">frame.</a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="about.html">Services</a>
+        </div>
+        <div class="footer-links">
+          <a href="#">Gallery</a>
+          <a href="#">FAQ</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

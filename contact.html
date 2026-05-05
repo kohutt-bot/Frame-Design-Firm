@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frame. Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="page-contact">
+    <header class="site-header site-header-light" id="top">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <a class="wordmark" href="index.html" aria-label="frame home">frame.</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <div class="site-nav-panel">
+          <div class="site-nav-header">
+            <button class="site-nav-close" type="button" aria-label="Close menu">
+              <span aria-hidden="true"></span>
+              <span class="site-nav-close-label">Menu</span>
+            </button>
+          </div>
+          <a class="site-nav-brand" href="index.html">frame.</a>
+          <div class="site-nav-links">
+            <a href="work.html">Work</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="contact-main">
+      <section class="contact-hero reveal">
+        <div class="contact-hero-inner">
+          <h1>Contact</h1>
+        </div>
+      </section>
+
+      <section class="contact-content reveal">
+        <div class="contact-intro-grid">
+          <h2>Contact</h2>
+          <p>For projects, collaborations, and inquiries.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:hello@frame.com">hello@frame.com</a></p>
+            </div>
+            <div>
+              <h3>Phone</h3>
+              <p><a href="tel:2125551200">212-555-1200</a></p>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <h2>Contact Form</h2>
+            <form class="contact-form">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" />
+              </label>
+              <label>
+                <span>email</span>
+                <input type="email" name="email" />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="1"></textarea>
+              </label>
+              <button class="pill-link contact-submit" type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-map reveal" aria-label="Studio location map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3067.5752238711434!2d-74.01551065!3d40.71231425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1b0cd3c8cb%3A0xe84d008d21ac0f87!2s230%20Vesey%20St%2C%20New%20York%2C%20NY%2010281!5e1!3m2!1sen!2sus!4v1777953106948!5m2!1sen!2sus"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal" id="contact">
+      <p class="footer-line">not a design firm.</p>
+      <div class="footer-grid">
+        <a class="footer-brand" href="index.html">frame.</a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="about.html">Services</a>
+        </div>
+        <div class="footer-links">
+          <a href="#">Gallery</a>
+          <a href="#">FAQ</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
